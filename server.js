@@ -358,7 +358,7 @@ app.delete('/produtos/:id', verificarJWT, async (req, res) => {
 
 app.get('/getProdutosBeFarm', async (_, res) => {
   try{
-    const query = await db.query('SELECT titulo, descricao, link_visualizacao FROM produtos WHERE exibir_no_carrossel = true AND pagina_carrossel_id = 2');
+    const query = await db.query('SELECT titulo, descricao, link_visualizacao FROM produtos WHERE exibir_no_carrossel = true AND pagina_carrossel_id = 1');
 
     if(query.rows.length === 0) {
       return res.status(400).json({error: 'Não possui nenhum produto permitido para aparecer no carrossel!'});
@@ -373,7 +373,7 @@ app.get('/getProdutosBeFarm', async (_, res) => {
 
 app.get('/getProdutosBlueSafe', async (_, res) => {
   try{
-    const query = await db.query('SELECT titulo, descricao, link_visualizacao FROM produtos WHERE exibir_no_carrossel = true AND pagina_carrossel_id = 3');
+    const query = await db.query('SELECT titulo, descricao, link_visualizacao FROM produtos WHERE exibir_no_carrossel = true AND pagina_carrossel_id = 2');
 
     if(query.rows.length === 0) {
       return res.status(400).json({error: 'Não possui nenhum produto permitido para aparecer no carrossel!'});
