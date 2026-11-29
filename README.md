@@ -65,3 +65,16 @@ O banco foi desenhado para ser relacional e normalizado. Estrutura das principai
 - **`empresas`**: Tabela de domínio contendo os setores (ex: BeFarm, BlueSafe).
 - **`paginas_carrossel`**: Tabela de domínio referenciando as páginas onde os produtos podem ser exibidos.
 - **`produtos`**: Entidade central. Possui FK (*Foreign Keys*) apontando para `empresas` e `paginas_carrossel`, além de armazenar as strings das imagens hospedadas na nuvem.
+
+### Como utilizar no seu PC
+- **`1 passo:`**: Baixar as extensões necessárias via terminal.
+> `npm i express pg bcrypt cloudinary cors dotenv express-rate-limit jsonwebtoken multer`
+- **`2 passo`**: Colar o comando SQL do arquivo "WadeBanco" no queryTool do postgreSQL.
+- **`3 passo`**: Criar uma conta no Cloudinary (no qual é guardado as imagens).
+- **`4 passo`**: Retirar o .example do nome deixando apenas .env.
+- **`5 passo`**: Preencher os campos em branco do arquivo env.
+- **`6 passo`**: Rodar o servidor via terminal.
+> `node --watch server.js`
+- **`7 passo`**: Conectar como admin na pagina login, no qual está linkada no final do footer em: "© 2026 Sua Empresa. Todos os direitos reservados."
+> `Nome: Wade || Email: admin@gmail.com || Senha: WBBEmpresas!`
+  
