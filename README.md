@@ -76,5 +76,5 @@ O banco foi desenhado para ser relacional e normalizado. Estrutura das principai
 - **`6 passo`**: Rodar o servidor via terminal.
 > `node --watch server.js`
 - **`7 passo`**: Conectar como admin na pagina login, no qual está linkada no final do footer em: "© 2026 Sua Empresa. Todos os direitos reservados."
-> `Nome: Wade || Email: admin@gmail.com || Senha: WBBEmpresas!`
+> `Nome: Wade Brasil || Email: admin@gmail.com || Senha: WBBEmpresas!`
   
