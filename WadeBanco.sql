@@ -68,6 +68,4 @@ INSERT INTO empresas (nome) VALUES
 ('BlueSafe');
 
 INSERT INTO admins (nome, email, senha) VALUES
-('Wade Brasil'),
-('admin@gmail.com'),
-('$2b$10$rkmvjm4sRmv98vCysG36juvAoA1VG/TuM4f.1COVyU94Ansrz0hXS');
+('Wade Brasil', 'admin@gmail.com', '$2b$10$rkmvjm4sRmv98vCysG36juvAoA1VG/TuM4f.1COVyU94Ansrz0hXS');
